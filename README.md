@@ -2,6 +2,8 @@
 
 ## 资源下载
 
+[下载 Claude-Cage 防封（RAR，99.9 MiB）](https://raw.githubusercontent.com/fallpine/YuQueResources/main/Resources/Claude-Cage防封.rar)
+
 [下载 iPhone Duo 适配指南（ZIP，2.9 MiB）](https://raw.githubusercontent.com/fallpine/YuQueResources/main/Resources/iPhone%20Duo适配指南.zip)
 
 ## 如何将 GitHub 文件链接转换为下载直链
